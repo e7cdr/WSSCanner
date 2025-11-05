@@ -1,0 +1,42 @@
+//---- Copiar solo los textos
+
+const rows = document.querySelectorAll('table tr');
+
+const tablecsv = Array.from(rows).map(row => Array.from(
+    row.querySelectorAll('td')).map(cell => cell.textContent.trim()));
+
+const csvGrid = tablecsv.map(row => row.join(', ')).join('\n');
+
+console.log("Textos en crudo copiados!"); 
+copy(csvGrid);
+
+
+//---- Copiar en formato Json sin Titulos
+
+const rows = document.querySelectorAll('tbody tr');
+
+const tableData = Array.from(rows).map(row => {
+  const cells = Array.from(row.querySelectorAll('td'));
+  const dataCells = cells.slice(0, -1);  // Skip the last <td> with buttons
+  return dataCells.map(cell => cell.textContent.trim());
+});
+console.log("Json sin titulos copiado!"); 
+copy(tableData); 
+
+
+//---- Copiar en formato json con titulos
+
+const headers = Array.from(document.querySelectorAll('thead th')).slice(0, -1).map
+                (th => th.textContent.trim().replace(/\s+/g, ' ').toLowerCase());
+
+const structuredData = tableData.map(row => {
+  const obj = {};
+  headers.forEach((header, index) => {
+    obj[header] = row[index] || ''; 
+  });
+  return obj;
+});
+
+console.log("Json con titulos copiado!"); 
+const jsonString = JSON.stringify(structuredData, null, 2);
+copy(jsonString);

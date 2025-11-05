@@ -1,0 +1,8 @@
+const rows = document.querySelectorAll('table tr');
+
+const tableData = Array.from(rows).map(row => Array.from(
+    row.querySelectorAll('td')).map(cell => cell.textContent.trim()));
+
+const csvGrid = tableData.map(row => row.join(', ')).join('\n');
+
+copy(csvGrid);

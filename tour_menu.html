@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+        <html><head><title>Daily Tour Menu</title>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.5; }
+            h1 { text-align: center; color: #333; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+            .note { background: #fff3cd; border: 1px solid #ffeaa7; padding: 10px; border-radius: 5px; margin-bottom: 20px; font-size: 0.9em; }
+            .tab-container { margin-bottom: 20px; }
+            .tab-buttons { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+            .tab-button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px 5px 0 0; cursor: pointer; font-size: 14px; }
+            .tab-button.active { background: #0056b3; }
+            .tab-button:hover { background: #0056b3; }
+            .tab-content { display: none; }
+            .tab-content.active { display: block; }
+            .destination { margin: 30px 0; padding: 20px; border: 2px solid #007bff; border-radius: 10px; background: #f8f9fa; }
+            .destination h2 { color: #007bff; margin-top: 0; font-size: 1.5em; }
+            .misc-section { margin: 30px 0; padding: 20px; border: 2px solid #6c757d; border-radius: 10px; background: #f8f9fa; }
+            .misc-section h2 { color: #6c757d; margin-top: 0; font-size: 1.5em; }
+            .message-card { background: white; margin: 15px 0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+            .message-header { font-size: 0.9em; color: #666; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+            .message-text { line-height: 1.4; margin-bottom: 10px; }
+            .attachments { margin-top: 10px; padding: 10px; background: #e9ecef; border-radius: 5px; }
+            .attachments h4 { margin: 0 0 10px 0; color: #495057; }
+            .att-item { display: inline-block; margin: 5px; padding: 5px; background: white; border-radius: 3px; border: 1px solid #dee2e6; }
+            img, video { max-width: 300px; height: auto; margin: 5px; border-radius: 5px; display: block; }
+            .doc-link { color: #007bff; text-decoration: none; font-weight: bold; }
+            .doc-link:hover { text-decoration: underline; }
+            .repeat-note { font-style: italic; color: #999; font-size: 0.8em; }
+        </style>
+        <script>
+            function openTab(tabName) {
+                var i, tabContent, tabButtons;
+                tabContent = document.getElementsByClassName("tab-content");
+                for (i = 0; i < tabContent.length; i++) {
+                    tabContent[i].style.display = "none";
+                }
+                tabButtons = document.getElementsByClassName("tab-button");
+                for (i = 0; i < tabButtons.length; i++) {
+                    tabButtons[i].className = tabButtons[i].className.replace(" active", "");
+                }
+                document.getElementById(tabName).style.display = "block";
+                event.currentTarget.className += " active";
+            }
+            // Open first tab by default
+            document.addEventListener('DOMContentLoaded', function() {
+                if (document.getElementsByClassName('tab-button').length > 0) {
+                    document.getElementsByClassName('tab-button')[0].click();
+                }
+            });
+        </script></head><body>
+<h1>Daily Tour Menu (2025-10-16)</h1>
+<div class="note"><strong>Note:</strong> Open this HTML file from the script's folder to view embedded media. Click attachments to open/download!</div>
+<div class="tab-container">
+<div class="tab-buttons">
+<button class="tab-button" onclick="openTab('brasil')">BRASIL</button><button class="tab-button" onclick="openTab('buenos_aires')">BUENOS AIRES</button><button class="tab-button" onclick="openTab('cusco')">CUSCO</button><button class="tab-button" onclick="openTab('eje_cafetero')">EJE CAFETERO</button><button class="tab-button" onclick="openTab('galapagos')">GALAPAGOS</button><button class="tab-button" onclick="openTab('medellin')">MEDELLIN</button><button class="tab-button" onclick="openTab('mexico')">MEXICO</button><button class="tab-button" onclick="openTab('panama')">PANAMA</button><button class="tab-button" onclick="openTab('punta_cana')">PUNTA CANA</button><button class="tab-button" onclick="openTab('misc')">MISC</button>
+</div>
+<div id="brasil" class="tab-content destination">
+<h2>📍 BRASIL</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/25/25 14:23 | 👤 +593 98 740 3113</div>
+<div class="message-text">🇧🇷✨ Brasil, vive lo más top 🇧🇷✨</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250925-WA0005.jpg" alt="IMG-20250925-WA0005.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250925-WA0005.jpg)</small></div>
+</div>
+</div>
+</div>
+<div id="buenos_aires" class="tab-content destination">
+<h2>📍 BUENOS AIRES</h2>
+<div class="message-card">
+<div class="message-header">🕒 10/14/25 13:55 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌎 Patagonia y mucho más 🇦🇷❄️</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20251014-WA0002.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20251014-WA0002.mp4" class="doc-link">Open VID-20251014-WA0002.mp4</a>)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 10/2/25 08:50 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌎🔥 Vive la combinación perfecta entre la vibrante Buenos Aires y la imponente naturaleza de El Calafate.</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0003.jpg" alt="IMG-20251002-WA0003.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0003.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0004.jpg" alt="IMG-20251002-WA0004.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0004.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0005.jpg" alt="IMG-20251002-WA0005.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0005.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0007.jpg" alt="IMG-20251002-WA0007.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0007.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0006.jpg" alt="IMG-20251002-WA0006.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0006.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0008.jpg" alt="IMG-20251002-WA0008.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0008.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0009.jpg" alt="IMG-20251002-WA0009.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0009.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0010.jpg" alt="IMG-20251002-WA0010.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0010.jpg)</small></div>
+<div class="att-item"><img src="tour_media/IMG-20251002-WA0011.jpg" alt="IMG-20251002-WA0011.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251002-WA0011.jpg)</small></div>
+</div>
+</div>
+</div>
+<div id="cusco" class="tab-content destination">
+<h2>📍 CUSCO</h2>
+<div class="message-card">
+<div class="message-header">🕒 10/15/25 09:21 | 👤 +593 98 740 3113</div>
+<div class="message-text">🇵🇪✨ ¡Vive la magia del Cusco con los PERÚ EXPERTS! ✨🇵🇪</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20251006-WA0001.jpg" alt="IMG-20251006-WA0001.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251006-WA0001.jpg)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/23/25 08:57 | 👤 +593 98 740 3113</div>
+<div class="message-text">🎯 Cusco completo y una parada que no te puedes perder… Ollantaytambo 🤩</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250923-WA0001.jpg" alt="IMG-20250923-WA0001.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250923-WA0001.jpg)</small></div>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250919-WA0001.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250919-WA0001.mp4" class="doc-link">Open VID-20250919-WA0001.mp4</a>)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/25/25 09:21 | 👤 +593 98 740 3113</div>
+<div class="message-text">🎯 Cusco completo una parada que no te puedes perder… 🤩</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250925-WA0001.jpg" alt="IMG-20250925-WA0001.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250925-WA0001.jpg)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/29/25 09:02 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌊🐧 Full Day Paracas 🇵🇪✨</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/30/25 09:41 | 👤 +593 98 740 3113</div>
+<div class="message-text">🇵🇪✨ Conoce LIMA&ICA Completo con los PERÚ EXPERTS ✨🇵🇪</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250930-WA0003.jpg" alt="IMG-20250930-WA0003.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250930-WA0003.jpg)</small></div>
+</div>
+</div>
+</div>
+<div id="eje_cafetero" class="tab-content destination">
+<h2>📍 EJE CAFETERO</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/25/25 12:24 | 👤 +593 98 740 3113</div>
+<div class="message-text">☕🌄 ¡Eje Cafetero completito en 4 días y 3 noches!</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250925-WA0003.jpg" alt="IMG-20250925-WA0003.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250925-WA0003.jpg)</small></div>
+</div>
+</div>
+</div>
+<div id="galapagos" class="tab-content destination">
+<h2>📍 GALAPAGOS</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/24/25 09:00 | 👤 +593 98 740 3113</div>
+<div class="message-text">✨ Ellos son el team que GARA de las Islas Galápagos: Daniela y Geovanny 🌊🐢</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250924-WA0001.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250924-WA0001.mp4" class="doc-link">Open VID-20250924-WA0001.mp4</a>)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/24/25 09:00 | 👤 +593 98 740 3113</div>
+<div class="message-text">*Recuerda que somos expertos en manejo de grupos* ✈️🐢✈️🦎</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250922-WA0000.jpg" alt="IMG-20250922-WA0000.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250922-WA0000.jpg)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/24/25 18:11 | 👤 +593 98 740 3113</div>
+<div class="message-text">*FERIADO DE NOVIEMBRE* últimos 4 espacios 🐢🐢🐢✈️</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><a href="tour_media/COTIZACION GALAPAGOS 4D 3 NTS 2025 PROMO FERIADO COMPRA INMEDIATA.docx" class="doc-link" download>COTIZACION GALAPAGOS 4D 3 NTS 2025 PROMO FERIADO COMPRA INMEDIATA.docx</a><br><small>(Download: COTIZACION GALAPAGOS 4D 3 NTS 2025 PROMO FERIADO COMPRA INMEDIATA.docx)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/29/25 08:42 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌊🐢 La primera experiencia de viaje de tu pequeño debe hacerse con el respaldo de expertos ✈️💙</div>
+</div>
+</div>
+<div id="medellin" class="tab-content destination">
+<h2>📍 MEDELLIN</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/23/25 14:54 | 👤 +593 98 740 3113</div>
+<div class="message-text">🇨🇴✨ ¡Qué chimba Medellín!</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250923-WA0016.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250923-WA0016.mp4" class="doc-link">Open VID-20250923-WA0016.mp4</a>)</small></div>
+</div>
+</div>
+</div>
+<div id="mexico" class="tab-content destination">
+<h2>📍 MEXICO</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/23/25 09:13 | 👤 +593 98 740 3113</div>
+<div class="message-text">*MEXICO* 🇲🇽🇲🇽</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20250923-WA0000.jpg" alt="IMG-20250923-WA0000.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20250923-WA0000.jpg)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/30/25 09:02 | 👤 +593 98 740 3113</div>
+<div class="message-text">🇲🇽✨ ¡México lo tiene todo y nosotros tenemos los planes perfectos para ti!</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250930-WA0002.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250930-WA0002.mp4" class="doc-link">Open VID-20250930-WA0002.mp4</a>)</small></div>
+</div>
+</div>
+</div>
+<div id="panama" class="tab-content destination">
+<h2>📍 PANAMA</h2>
+<div class="message-card">
+<div class="message-header">🕒 9/25/25 12:57 | 👤 +593 98 740 3113</div>
+<div class="message-text">*Recuerda que todos nuestros servicios en Panamá son en privada y garantizados* ✈️🇵🇦</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250925-WA0004.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250925-WA0004.mp4" class="doc-link">Open VID-20250925-WA0004.mp4</a>)</small></div>
+</div>
+</div>
+</div>
+<div id="punta_cana" class="tab-content destination">
+<h2>📍 PUNTA CANA</h2>
+<div class="message-card">
+<div class="message-header">🕒 10/14/25 09:01 | 👤 +593 98 740 3113</div>
+<div class="message-text">✨ Imagínate tú aquí… 🌊☀️ en un crucero sin visa por el Caribe 🚢🚢🚢</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><img src="tour_media/IMG-20251014-WA0000.jpg" alt="IMG-20251014-WA0000.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><br><small>(Image: IMG-20251014-WA0000.jpg)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/25/25 09:15 | 👤 +593 98 740 3113</div>
+<div class="message-text">✨ Imagínate tú aquí… 🌊☀️ en un crucero sin visa por el Caribe 🛳️</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250925-WA0000.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250925-WA0000.mp4" class="doc-link">Open VID-20250925-WA0000.mp4</a>)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/30/25 09:00 | 👤 +593 98 740 3113</div>
+<div class="message-text">✨ Paquetes Caribe ✨</div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250919-WA0002.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250919-WA0002.mp4" class="doc-link">Open VID-20250919-WA0002.mp4</a>)</small></div>
+</div>
+</div>
+</div>
+<div id="misc" class="tab-content misc-section">
+<h2>📂 MISC (Non-keyword Messages)</h2>
+<div class="message-card">
+<div class="message-header">🕒 10/1/25 14:09 | 👤 +593 98 740 3113</div>
+<div class="message-text">🛑🛑</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 10/1/25 15:49 | 👤 QUE GARA VIAJAR</div>
+<div class="message-text">https://vm.tiktok.com/ZMHWG5HCGFUTa-5n2xt/</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 10/3/25 16:11 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌊🚢 Somos tu Central de Cruceros 🌎✨</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/23/25 11:13 | 👤 +593 98 740 3113</div>
+<div class="message-text">🌎🔥 la vibrante Argentina. Un viaje que lo tiene todo: cultura, gastronomía, historia y paisajes de otro mundo.</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/23/25 11:13 | 👤 +593 98 740 3113</div>
+<div class="message-text"></div>
+<div class="attachments">
+<h4>📎 Attachments:</h4>
+<div class="att-item"><video controls width="300"><source src="tour_media/VID-20250923-WA0006.mp4" type="video/mp4"></video><br><small>(Video: <a href="tour_media/VID-20250923-WA0006.mp4" class="doc-link">Open VID-20250923-WA0006.mp4</a>)</small></div>
+</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/24/25 10:37 | 👤 +593 98 740 3113</div>
+<div class="message-text">😍✈️</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/26/25 14:53 | 👤 +593 98 740 3113</div>
+<div class="message-text">Cotiza tu crucero con nosotros recuerda el respaldo sólo te lo da QUE GARA VIAJAR</div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/29/25 08:42 | 👤 +593 98 740 3113</div>
+<div class="message-text"><Media omitted></div>
+</div>
+<div class="message-card">
+<div class="message-header">🕒 9/29/25 15:52 | 👤 +593 98 740 3113</div>
+<div class="message-text">This message was deleted</div>
+</div>
+</div>
+</div>
+</body></html>

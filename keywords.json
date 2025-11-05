@@ -1,0 +1,71 @@
+{
+    "Mexico": [
+        "MEXICO",
+        "🇲🇽",
+        "CANCÚN",
+        "RIVIERA MAYA",
+        "CIUDAD DE MÉXICO",
+        "OAXACA",
+        "CHIAPAS",
+        "GUADALAJARA"
+    ],
+    "Buenos Aires": [
+        "BUENOS AIRES",
+        "🇦🇷",
+        "EL CALAFATE",
+        "PATAGONIA",
+        "GLACIAR PERITO MORENO"
+    ],
+    "Punta Cana": [
+        "PUNTA CANA",
+        "REPÚBLICA DOMINICANA",
+        "🇩🇴",
+        "CARIBE"
+    ],
+    "Cusco": [
+        "CUSCO",
+        "OLLANTAYTAMBO",
+        "🇵🇪",
+        "MACHU PICCHU",
+        "PERÚ EXPERTS"
+    ],
+    "Galapagos": [
+        "GALÁPAGOS",
+        "🐢",
+        "ISLAS GALÁPAGOS",
+        "PARQUE NACIONAL GALÁPAGOS"
+    ],
+    "Medellin": [
+        "MEDELLÍN",
+        "🇨🇴",
+        "COLOMBIA",
+        "QUÉ CHIMBA"
+    ],
+    "Brasil": [
+        "BRASIL",
+        "🇧🇷",
+        "PLAYAS PARADISÍACAS"
+    ],
+    "Eje Cafetero": [
+        "EJE CAFETERO",
+        "SALENTO",
+        "VALLE DE COCORA",
+        "PARQUE DEL CAFÉ"
+    ],
+    "Panama": [
+        "PANAMÁ",
+        "🇵🇦",
+        "SERVICIOS EN PRIVADA"
+    ],
+    "Paracas": [
+        "PARACAS",
+        "ISLAS BALLESTAS",
+        "RESERVA NACIONAL DE PARACAS"
+    ],
+    "Lima Ica": [
+        "LIMA",
+        "ICA",
+        "HUACACHINA",
+        "LIMA&ICA"
+    ]
+}
